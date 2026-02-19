@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá, eu sou o Gabriel Salomão! 🛡️
 
-<!--
-**gsalomao1/gsalomao1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou um **Analista de Segurança da Informação** focado em Blue Team, operando primariamente na intersecção entre infraestrutura técnica e defesa ativa. Meu foco é reduzir o Tempo Médio de Resposta (MTTR) de SOCs através de Engenharia de Detecção e Automação de Segurança.
 
-Here are some ideas to get you started:
+### 🎯 Foco de Atuação
+- **Detection Engineering:** Criação e tunagem de regras analíticas em ambientes de SIEM/XDR (Wazuh).
+- **Security Automation:** Desenvolvimento de playbooks e automações de contenção (DFIR) utilizando nativamente PowerShell e Python.
+- **Threat Hunting & DFIR:** Monitoramento comportamental, análise forense e isolamento de ameaças (Velociraptor, Malwarebytes ThreatDown).
+- **Host Hardening:** Aplicação de políticas de segurança e redução de superfície de ataque em servidores Windows e Linux.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Ferramentas
+* **Segurança:** Wazuh (SIEM), Velociraptor, Malwarebytes EDR, Windows Defender Firewall.
+* **Linguagens:** PowerShell, Python, Bash.
+* **Infraestrutura:** Windows Server, Linux, Microsoft IIS, Active Directory (IAM), VMware.
+
+---
+📫 **Como me encontrar:** [LinkedIn - Gabriel Salomão](https://www.linkedin.com/in/gsalomao)
